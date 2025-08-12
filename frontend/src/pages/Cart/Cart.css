@@ -1,0 +1,140 @@
+/* Cart Container */
+.cart {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Cart Items */
+.cart-items {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-items-title {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.cart-items-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.cart-items-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.cart-items-item p {
+  margin: 0 10px;
+  flex: 1;
+  text-align: center;
+}
+
+.cart-items-item button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff4d4d;
+  color: white;
+  cursor: pointer;
+}
+
+.cart-items-item button:hover {
+  background-color: #ff3333;
+}
+
+/* Cart Bottom Section */
+.cart-bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cart-total {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #ddd;
+  margin-right: 20px;
+}
+
+.cart-total h2 {
+  margin-bottom: 20px;
+}
+
+.cart-total-details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.cart-total-details hr {
+  margin: 10px 0;
+}
+
+.cart-total button {
+  width: 100%;
+  padding: 10px;
+  background-color: tomato;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.cart-total button:hover {
+  background-color: #e04e4e;
+}
+
+/* Cart Promo Code Section */
+.cart-promocode {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+
+.cart-promocode p {
+  margin-bottom: 20px;
+}
+
+.cart-promocode-input {
+  display: flex;
+}
+
+.cart-promocode-input input {
+  flex: 1;
+  padding: 10px;
+  margin-right: 10px;
+  border: 1px solid #ddd;
+}
+
+.cart-promocode-input button {
+  padding: 10px;
+  background-color: black;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.cart-promocode-input button:hover {
+  background-color:black;
+}
+
+/* Responsive Design */
+@media (max-width: 750px) {
+  .cart-bottom {
+    flex-direction: column-reverse;
+  }
+  .cart-promocode {
+    justify-content: start;
+  }
+}
