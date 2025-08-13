@@ -62,7 +62,7 @@ Food Wala is a full-stack food ordering system built with the **MERN** stack (Mo
 ---
 
 ### Screenshots
-<img width="1710" height="1107" alt="Image" src="https://github.com/user-attachments/assets/a9f6d3c6-3bd0-4d0e-a318-88c54dcbcc01" />
+<img width="1710" height="1107" alt="Image" src="https://github.com/user-attachments/assets/a1d1e156-5db7-4dab-84b7-50db31421ddc" />
 
 
 ---
