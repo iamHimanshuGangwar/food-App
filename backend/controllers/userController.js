@@ -64,4 +64,8 @@ const registerUser = async (req, res) => {
     }
 };
 
+const verifyOrder = async (req, res) => {
+    
+};
+
 export { loginUser, registerUser };

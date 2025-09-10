@@ -7,7 +7,9 @@ import foodRouter from "./routes/foodRoute.js";
 import userRouter from "./routes/userRoute.js";
 import cartRouter from "./routes/cartRoute.js";
 import orderRouter from "./routes/orderRoute.js";
+import chatbotRoutes from './routes/chatbot.js';
 
+// Load environment variables
 dotenv.config();
 
 // Initialize Express app
@@ -17,13 +19,13 @@ const port = process.env.PORT || 4000;
 // Middleware
 app.use(express.json());
 app.use(cors({
-    origin: process.env.FRONTEND_URL || "*", // Allow frontend requests
+    origin: process.env.FRONTEND_URL || "*", // Allow frontend requests from any origin if not set
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true
 }));
-app.use(express.urlencoded({ extended: true })); 
+app.use(express.urlencoded({ extended: true }));
 
-// Connect to database
+// Connect to MongoDB
 connectDB();
 
 // API Routes
@@ -33,12 +35,15 @@ app.use("/api/user", userRouter);
 app.use("/api/cart", cartRouter);
 app.use("/api/order", orderRouter);
 
+// Chatbot API route
+app.use('/api/chatbot', chatbotRoutes);
+
 // Default route
 app.get("/", (req, res) => {
     res.send("API is working!");
 });
 
-// 404 Handler (Catch invalid routes)
+// 404 Handler for non-existing routes
 app.use((req, res) => {
     res.status(404).json({ success: false, message: "API route not found" });
 });
